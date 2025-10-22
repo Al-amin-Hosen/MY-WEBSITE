@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+
+</head>
+
+<body>
+
+
+    <nav class="navbar navbar-expand-lg">
+        <div class="container-fluid">
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarTogglerDemo03"
+                aria-controls="navbarTogglerDemo03" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <a class="navbar-brand" href="index.html">Home</a>
+            <div class="collapse navbar-collapse" id="navbarTogglerDemo03">
+                <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="About.html">About</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="service.html">Our service</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link " href="contuct.html">contuct</a>
+                    </li>
+                </ul>
+                <form class="d-flex" role="search">
+                    <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search" />
+                    <button class="btn btn-outline-success" type="submit">Search</button>
+                </form>
+            </div>
+        </div>
+    </nav>
+
+    <section class="contact-page-section">
+        <div class="container">
+            <div class="sec-title">
+                <div class="title">Contact Us</div>
+                <h2>Let's Get in Touch.</h2>
+            </div>
+            <div class="inner-container">
+                <div class="row clearfix">
+
+                    <!--Form Column-->
+                    <div class="form-column col-md-8 col-sm-12 col-xs-12">
+                        <div class="inner-column">
+
+                            <!--Contact Form-->
+                            <div class="contact-form">
+                                <form method="post" action="sendemail.php" id="contact-form">
+                                    <div class="row clearfix">
+                                        <div class="form-group col-md-6 col-sm-6 co-xs-12">
+                                            <input type="text" name="name" value="" placeholder="Name" required>
+                                        </div>
+                                        <div class="form-group col-md-6 col-sm-6 co-xs-12">
+                                            <input type="email" name="email" value="" placeholder="Email" required>
+                                        </div>
+                                        <div class="form-group col-md-6 col-sm-6 co-xs-12">
+                                            <input type="text" name="subject" value="" placeholder="Subject" required>
+                                        </div>
+                                        <div class="form-group col-md-6 col-sm-6 co-xs-12">
+                                            <input type="text" name="phone" value="" placeholder="Phone" required>
+                                        </div>
+                                        <div class="form-group col-md-12 col-sm-12 co-xs-12">
+                                            <textarea name="message" placeholder="Massage"></textarea>
+                                        </div>
+                                        <div class="form-group col-md-12 col-sm-12 co-xs-12">
+                                            <button type="submit" class="theme-btn btn-style-one">Send Now</button>
+                                        </div>
+                                    </div>
+                                </form>
+                            </div>
+                            <!--End Contact Form-->
+
+                        </div>
+                    </div>
+
+                    <!--Info Column-->
+                    <div class="info-column col-md-4 col-sm-12 col-xs-12">
+                        <div class="inner-column">
+                            <h2>Contact Info</h2>
+                            <ul class="list-info">
+                                <li><i class="fas fa-globe"></i> IITB Lothifpur Colony , Bogura.</li>
+                                <li><i class="far fa-envelope"></i>alamin.hosen4842@gmail.com</li>
+                                <li><i class="fas fa-phone"></i>01740069523 <br> 01834017421</li>
+                            </ul>
+                            <ul class="social-icon-four">
+                                <li class="follow">Follow on: </li>
+                                <li><a href="https://www.facebook.com/share/19iUtEHVdQ/"><i class="fab fa-facebook-f"></i></a></li>
+                                <li><a href="#"><i class="fab fa-twitter"></i></a></li>
+                                <li><a href="#"><i class="fab fa-google-plus-g"></i></a></li>
+                                <li><a href="#"><i class="fab fa-dribbble"></i></a></li>
+                                <li><a href="#"><i class="fab fa-pinterest-p"></i></a></li>
+                            </ul>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </section>
+
+ <footer>
+    <p>© 2025 My Website 😊</p>
+  </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+</body>
+
+</html>
